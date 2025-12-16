@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>game score</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <div class="header">
+    <h1>LOCAL GAME SCORE</h1>
+   </div>
+   <form id="scoreForm">
+     <div>
+       <label for="game">Game:</label><br>
+       <input type="text" id="game" name="game" placeholder="Enter game name" required>
+     </div>
+     <br>
+     <div>
+       <label for="player">Player:</label><br>
+       <input type="text" id="player" name="player" placeholder="Enter player name" required>
+     </div>
+     <br>
+     <div>
+       <label for="score">Score:</label><br>
+       <input type="number" id="score" name="score" placeholder="Enter score" required>
+     </div>
+     <br>
+     <button type="submit">Submit</button>
+   </form>
+
+   <div  id="datacontainer"></div>
+
+ 
+  
+  <script src="./script.js"></script>
+</body>
+</html>
