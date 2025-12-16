@@ -1,38 +1,51 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>game score</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>game score</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-   <div class="header">
+
+  <div class="header">
     <h1>LOCAL GAME SCORE</h1>
-   </div>
-   <form id="scoreForm">
-     <div>
-       <label for="game">Game:</label><br>
-       <input type="text" id="game" name="game" placeholder="Enter game name" required>
-     </div>
-     <br>
-     <div>
-       <label for="player">Player:</label><br>
-       <input type="text" id="player" name="player" placeholder="Enter player name" required>
-     </div>
-     <br>
-     <div>
-       <label for="score">Score:</label><br>
-       <input type="number" id="score" name="score" placeholder="Enter score" required>
-     </div>
-     <br>
-     <button type="submit">Submit</button>
-   </form>
+  </div>
 
-   <div  id="datacontainer"></div>
+  <form id="scoreForm">
+    <div>
+      <label for="game">Game:</label><br>
+      <input type="text" id="game" name="game" placeholder="Enter game name" required>
+    </div>
+    <br>
 
+    <div>
+      <label for="player">Player:</label><br>
+      <input type="text" id="player" name="player" placeholder="Enter player name" required>
+    </div>
+    <br>
+
+    <div>
+      <label for="score">Score:</label><br>
+      <input type="number" id="score" name="score" placeholder="Enter score" required>
+    </div>
+    <br>
+
+    <button type="submit">Submit</button>
+  </form>
+  <div class="sort">
+    <label for="sort">Sort By</label>
+    <select id="sort">
+      <option value="id">Id</option>
+      <option value="game">Game</option>
+      <option value="player">Player</option>
+      <option value="score">Score</option>
+    </select>
+  </div>
  
-  
+
+  <div id="datacontainer"></div>
+
   <script src="./script.js"></script>
 </body>
 </html>

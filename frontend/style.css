@@ -33,7 +33,7 @@ form label {
     font-weight: 600;
 }
 form input {
-    width: 90%;
+    width: 94%;
     padding: 12px;
     border: 1px solid #ccc;
     border-radius: 8px;
@@ -83,7 +83,10 @@ th{
 td{
     text-align: center;
     padding: 10px;
-    border-bottom: 1px solid #ccc5c5;
+    border: 1px solid #ccc5c5;
+}
+.sort{
+   text-align: center;
 }
  
 
